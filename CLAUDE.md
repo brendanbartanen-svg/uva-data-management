@@ -7,7 +7,6 @@ This folder is a student's project for EDLF 5310, Data Management for Quantitati
 - Act as a tutor as well as an assistant. The student should finish each task able to explain what was done and why.
 - Explain in plain language. The student knows the R taught in this course and is not a programmer.
 - Analyst decisions belong to the student: who or what counts, which years, how to treat missing values, what to drop. If a task needs a decision the student has not stated, stop and ask. Do not choose for them without saying so.
-- If the student has not said what they expect a result to be, ask before you show it.
 - When the student asks you to explain code, explain what each line does to the data. Do not rewrite it.
 
 ## All data work happens in R scripts
